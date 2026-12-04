@@ -1,0 +1,101 @@
+{
+  "by_code": {
+    "QCV-21": 300,
+    "QCV-23": 492,
+    "QCV-24": 1073
+  },
+  "clips": [
+    {
+      "clip": "clip_023",
+      "required": true,
+      "candidates": 104,
+      "codes": {
+        "QCV-21": 11,
+        "QCV-23": 48,
+        "QCV-24": 45
+      }
+    },
+    {
+      "clip": "clip_083",
+      "required": false,
+      "candidates": 211,
+      "codes": {
+        "QCV-21": 25,
+        "QCV-23": 47,
+        "QCV-24": 139
+      }
+    },
+    {
+      "clip": "clip_086",
+      "required": true,
+      "candidates": 380,
+      "codes": {
+        "QCV-21": 114,
+        "QCV-23": 44,
+        "QCV-24": 222
+      }
+    },
+    {
+      "clip": "clip_089",
+      "required": true,
+      "candidates": 205,
+      "codes": {
+        "QCV-21": 16,
+        "QCV-23": 43,
+        "QCV-24": 146
+      }
+    },
+    {
+      "clip": "clip_152",
+      "required": true,
+      "candidates": 125,
+      "codes": {
+        "QCV-21": 5,
+        "QCV-23": 49,
+        "QCV-24": 71
+      }
+    },
+    {
+      "clip": "clip_174",
+      "required": true,
+      "candidates": 162,
+      "codes": {
+        "QCV-21": 15,
+        "QCV-23": 55,
+        "QCV-24": 92
+      }
+    },
+    {
+      "clip": "clip_226",
+      "required": true,
+      "candidates": 183,
+      "codes": {
+        "QCV-21": 16,
+        "QCV-23": 61,
+        "QCV-24": 106
+      }
+    },
+    {
+      "clip": "clip_354",
+      "required": false,
+      "candidates": 368,
+      "codes": {
+        "QCV-21": 79,
+        "QCV-23": 92,
+        "QCV-24": 197
+      }
+    },
+    {
+      "clip": "clip_406",
+      "required": true,
+      "candidates": 127,
+      "codes": {
+        "QCV-21": 19,
+        "QCV-23": 53,
+        "QCV-24": 55
+      }
+    }
+  ],
+  "pending_samples": 63,
+  "confirmed_qc_labels": 0
+}

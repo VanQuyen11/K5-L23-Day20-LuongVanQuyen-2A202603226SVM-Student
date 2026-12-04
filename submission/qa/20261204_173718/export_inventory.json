@@ -1,0 +1,83 @@
+[
+  {
+    "clip": "clip_023",
+    "frames": 50,
+    "tracks": 58,
+    "track_frames": 177,
+    "source": "clip_023_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_083",
+    "frames": 50,
+    "tracks": 156,
+    "track_frames": 281,
+    "source": "clip_083_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_086",
+    "frames": 50,
+    "tracks": 240,
+    "track_frames": 391,
+    "source": "clip_086_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_089",
+    "frames": 50,
+    "tracks": 152,
+    "track_frames": 221,
+    "source": "clip_089_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_152",
+    "frames": 50,
+    "tracks": 75,
+    "track_frames": 161,
+    "source": "clip_152_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_174",
+    "frames": 50,
+    "tracks": 95,
+    "track_frames": 217,
+    "source": "clip_174_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_226",
+    "frames": 50,
+    "tracks": 118,
+    "track_frames": 222,
+    "source": "clip_226_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_354",
+    "frames": 50,
+    "tracks": 234,
+    "track_frames": 554,
+    "source": "clip_354_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "clip": "clip_406",
+    "frames": 50,
+    "tracks": 71,
+    "track_frames": 193,
+    "source": "clip_406_source_5fps.mp4",
+    "width": 1280,
+    "height": 720
+  }
+]

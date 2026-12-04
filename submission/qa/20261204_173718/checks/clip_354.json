@@ -1,0 +1,2946 @@
+[
+  {
+    "code": "QCV-21",
+    "track": 10,
+    "label": "traffic_light",
+    "frame": 2,
+    "detail": "track #6 dừng ở f0, track #10 cùng lớp bắt đầu ngay cạnh ở f2: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 10,
+    "label": "traffic_light",
+    "frame": 2,
+    "detail": "track #9 dừng ở f1, track #10 cùng lớp bắt đầu ngay cạnh ở f2: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 11,
+    "label": "traffic_sign",
+    "frame": 3,
+    "detail": "track #7 dừng ở f2, track #11 cùng lớp bắt đầu ngay cạnh ở f3: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 12,
+    "label": "traffic_sign",
+    "frame": 3,
+    "detail": "track #8 dừng ở f1, track #12 cùng lớp bắt đầu ngay cạnh ở f3: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 18,
+    "label": "road_curb",
+    "frame": 5,
+    "detail": "track #3 dừng ở f3, track #18 cùng lớp bắt đầu ngay cạnh ở f5: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 19,
+    "label": "traffic_light",
+    "frame": 5,
+    "detail": "track #10 dừng ở f4, track #19 cùng lớp bắt đầu ngay cạnh ở f5: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 24,
+    "label": "traffic_light",
+    "frame": 7,
+    "detail": "track #5 dừng ở f5, track #24 cùng lớp bắt đầu ngay cạnh ở f7: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 27,
+    "label": "traffic_light",
+    "frame": 8,
+    "detail": "track #25 dừng ở f7, track #27 cùng lớp bắt đầu ngay cạnh ở f8: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 29,
+    "label": "road_curb",
+    "frame": 9,
+    "detail": "track #4 dừng ở f7, track #29 cùng lớp bắt đầu ngay cạnh ở f9: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 30,
+    "label": "traffic_sign",
+    "frame": 9,
+    "detail": "track #11 dừng ở f8, track #30 cùng lớp bắt đầu ngay cạnh ở f9: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 31,
+    "label": "traffic_sign",
+    "frame": 9,
+    "detail": "track #11 dừng ở f8, track #31 cùng lớp bắt đầu ngay cạnh ở f9: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 31,
+    "label": "traffic_sign",
+    "frame": 9,
+    "detail": "track #12 dừng ở f6, track #31 cùng lớp bắt đầu ngay cạnh ở f9: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 37,
+    "label": "road_curb",
+    "frame": 11,
+    "detail": "track #29 dừng ở f9, track #37 cùng lớp bắt đầu ngay cạnh ở f11: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 38,
+    "label": "traffic_light",
+    "frame": 11,
+    "detail": "track #24 dừng ở f10, track #38 cùng lớp bắt đầu ngay cạnh ở f11: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 38,
+    "label": "traffic_light",
+    "frame": 11,
+    "detail": "track #27 dừng ở f10, track #38 cùng lớp bắt đầu ngay cạnh ở f11: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 39,
+    "label": "traffic_light",
+    "frame": 12,
+    "detail": "track #24 dừng ở f10, track #39 cùng lớp bắt đầu ngay cạnh ở f12: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 39,
+    "label": "traffic_light",
+    "frame": 12,
+    "detail": "track #38 dừng ở f11, track #39 cùng lớp bắt đầu ngay cạnh ở f12: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 40,
+    "label": "traffic_light",
+    "frame": 12,
+    "detail": "track #27 dừng ở f10, track #40 cùng lớp bắt đầu ngay cạnh ở f12: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 40,
+    "label": "traffic_light",
+    "frame": 12,
+    "detail": "track #38 dừng ở f11, track #40 cùng lớp bắt đầu ngay cạnh ở f12: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 41,
+    "label": "traffic_sign",
+    "frame": 13,
+    "detail": "track #31 dừng ở f11, track #41 cùng lớp bắt đầu ngay cạnh ở f13: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 42,
+    "label": "road_curb",
+    "frame": 14,
+    "detail": "track #26 dừng ở f12, track #42 cùng lớp bắt đầu ngay cạnh ở f14: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 42,
+    "label": "road_curb",
+    "frame": 14,
+    "detail": "track #36 dừng ở f11, track #42 cùng lớp bắt đầu ngay cạnh ở f14: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 43,
+    "label": "traffic_light",
+    "frame": 14,
+    "detail": "track #39 dừng ở f12, track #43 cùng lớp bắt đầu ngay cạnh ở f14: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 48,
+    "label": "traffic_light",
+    "frame": 17,
+    "detail": "track #19 dừng ở f15, track #48 cùng lớp bắt đầu ngay cạnh ở f17: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 49,
+    "label": "traffic_sign",
+    "frame": 17,
+    "detail": "track #41 dừng ở f14, track #49 cùng lớp bắt đầu ngay cạnh ở f17: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 50,
+    "label": "traffic_sign",
+    "frame": 17,
+    "detail": "track #41 dừng ở f14, track #50 cùng lớp bắt đầu ngay cạnh ở f17: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 52,
+    "label": "traffic_sign",
+    "frame": 18,
+    "detail": "track #50 dừng ở f17, track #52 cùng lớp bắt đầu ngay cạnh ở f18: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 53,
+    "label": "traffic_light",
+    "frame": 19,
+    "detail": "track #43 dừng ở f17, track #53 cùng lớp bắt đầu ngay cạnh ở f19: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 54,
+    "label": "traffic_sign",
+    "frame": 19,
+    "detail": "track #49 dừng ở f17, track #54 cùng lớp bắt đầu ngay cạnh ở f19: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 54,
+    "label": "traffic_sign",
+    "frame": 19,
+    "detail": "track #50 dừng ở f17, track #54 cùng lớp bắt đầu ngay cạnh ở f19: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 54,
+    "label": "traffic_sign",
+    "frame": 19,
+    "detail": "track #51 dừng ở f17, track #54 cùng lớp bắt đầu ngay cạnh ở f19: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 54,
+    "label": "traffic_sign",
+    "frame": 19,
+    "detail": "track #52 dừng ở f18, track #54 cùng lớp bắt đầu ngay cạnh ở f19: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 58,
+    "label": "traffic_sign",
+    "frame": 21,
+    "detail": "track #52 dừng ở f18, track #58 cùng lớp bắt đầu ngay cạnh ở f21: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 58,
+    "label": "traffic_sign",
+    "frame": 21,
+    "detail": "track #54 dừng ở f20, track #58 cùng lớp bắt đầu ngay cạnh ở f21: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 62,
+    "label": "road_curb",
+    "frame": 23,
+    "detail": "track #42 dừng ở f20, track #62 cùng lớp bắt đầu ngay cạnh ở f23: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 63,
+    "label": "road_curb",
+    "frame": 23,
+    "detail": "track #37 dừng ở f20, track #63 cùng lớp bắt đầu ngay cạnh ở f23: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 65,
+    "label": "traffic_sign",
+    "frame": 23,
+    "detail": "track #54 dừng ở f20, track #65 cùng lớp bắt đầu ngay cạnh ở f23: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 65,
+    "label": "traffic_sign",
+    "frame": 23,
+    "detail": "track #58 dừng ở f21, track #65 cùng lớp bắt đầu ngay cạnh ở f23: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 66,
+    "label": "road_curb",
+    "frame": 25,
+    "detail": "track #63 dừng ở f23, track #66 cùng lớp bắt đầu ngay cạnh ở f25: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 69,
+    "label": "traffic_light",
+    "frame": 26,
+    "detail": "track #67 dừng ở f25, track #69 cùng lớp bắt đầu ngay cạnh ở f26: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 70,
+    "label": "traffic_sign",
+    "frame": 26,
+    "detail": "track #65 dừng ở f23, track #70 cùng lớp bắt đầu ngay cạnh ở f26: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 71,
+    "label": "traffic_light",
+    "frame": 27,
+    "detail": "track #67 dừng ở f25, track #71 cùng lớp bắt đầu ngay cạnh ở f27: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 71,
+    "label": "traffic_light",
+    "frame": 27,
+    "detail": "track #69 dừng ở f26, track #71 cùng lớp bắt đầu ngay cạnh ở f27: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 72,
+    "label": "traffic_light",
+    "frame": 29,
+    "detail": "track #69 dừng ở f26, track #72 cùng lớp bắt đầu ngay cạnh ở f29: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 72,
+    "label": "traffic_light",
+    "frame": 29,
+    "detail": "track #71 dừng ở f27, track #72 cùng lớp bắt đầu ngay cạnh ở f29: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 74,
+    "label": "traffic_light",
+    "frame": 30,
+    "detail": "track #71 dừng ở f27, track #74 cùng lớp bắt đầu ngay cạnh ở f30: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 74,
+    "label": "traffic_light",
+    "frame": 30,
+    "detail": "track #72 dừng ở f29, track #74 cùng lớp bắt đầu ngay cạnh ở f30: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 75,
+    "label": "traffic_light",
+    "frame": 30,
+    "detail": "track #64 dừng ở f28, track #75 cùng lớp bắt đầu ngay cạnh ở f30: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 76,
+    "label": "traffic_light",
+    "frame": 31,
+    "detail": "track #72 dừng ở f29, track #76 cùng lớp bắt đầu ngay cạnh ở f31: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 76,
+    "label": "traffic_light",
+    "frame": 31,
+    "detail": "track #74 dừng ở f30, track #76 cùng lớp bắt đầu ngay cạnh ở f31: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 79,
+    "label": "traffic_light",
+    "frame": 32,
+    "detail": "track #53 dừng ở f30, track #79 cùng lớp bắt đầu ngay cạnh ở f32: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 80,
+    "label": "traffic_light",
+    "frame": 33,
+    "detail": "track #75 dừng ở f31, track #80 cùng lớp bắt đầu ngay cạnh ở f33: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 82,
+    "label": "crosswalk",
+    "frame": 34,
+    "detail": "track #77 dừng ở f32, track #82 cùng lớp bắt đầu ngay cạnh ở f34: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 86,
+    "label": "crosswalk",
+    "frame": 36,
+    "detail": "track #85 dừng ở f35, track #86 cùng lớp bắt đầu ngay cạnh ở f36: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 89,
+    "label": "crosswalk",
+    "frame": 37,
+    "detail": "track #85 dừng ở f35, track #89 cùng lớp bắt đầu ngay cạnh ở f37: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 91,
+    "label": "traffic_light",
+    "frame": 37,
+    "detail": "track #79 dừng ở f35, track #91 cùng lớp bắt đầu ngay cạnh ở f37: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 93,
+    "label": "traffic_light",
+    "frame": 38,
+    "detail": "track #79 dừng ở f35, track #93 cùng lớp bắt đầu ngay cạnh ở f38: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 93,
+    "label": "traffic_light",
+    "frame": 38,
+    "detail": "track #91 dừng ở f37, track #93 cùng lớp bắt đầu ngay cạnh ở f38: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 95,
+    "label": "traffic_light",
+    "frame": 39,
+    "detail": "track #80 dừng ở f37, track #95 cùng lớp bắt đầu ngay cạnh ở f39: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 96,
+    "label": "traffic_sign",
+    "frame": 39,
+    "detail": "track #92 dừng ở f37, track #96 cùng lớp bắt đầu ngay cạnh ở f39: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 99,
+    "label": "traffic_sign",
+    "frame": 42,
+    "detail": "track #70 dừng ở f40, track #99 cùng lớp bắt đầu ngay cạnh ở f42: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 100,
+    "label": "traffic_sign",
+    "frame": 42,
+    "detail": "track #96 dừng ở f39, track #100 cùng lớp bắt đầu ngay cạnh ở f42: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 102,
+    "label": "road_curb",
+    "frame": 44,
+    "detail": "track #87 dừng ở f41, track #102 cùng lớp bắt đầu ngay cạnh ở f44: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 103,
+    "label": "road_curb",
+    "frame": 44,
+    "detail": "track #87 dừng ở f41, track #103 cùng lớp bắt đầu ngay cạnh ở f44: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 105,
+    "label": "traffic_light",
+    "frame": 45,
+    "detail": "track #95 dừng ở f44, track #105 cùng lớp bắt đầu ngay cạnh ở f45: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 136,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track #128 dừng ở f13, track #136 cùng lớp bắt đầu ngay cạnh ở f14: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 152,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track #142 dừng ở f19, track #152 cùng lớp bắt đầu ngay cạnh ở f20: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 154,
+    "label": "drivable",
+    "frame": 23,
+    "detail": "track #152 dừng ở f20, track #154 cùng lớp bắt đầu ngay cạnh ở f23: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 157,
+    "label": "drivable",
+    "frame": 25,
+    "detail": "track #153 dừng ở f23, track #157 cùng lớp bắt đầu ngay cạnh ở f25: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 186,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track #161 dừng ở f27, track #186 cùng lớp bắt đầu ngay cạnh ở f30: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 188,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track #177 dừng ở f27, track #188 cùng lớp bắt đầu ngay cạnh ở f30: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 189,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track #178 dừng ở f27, track #189 cùng lớp bắt đầu ngay cạnh ở f30: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 190,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track #182 dừng ở f30, track #190 cùng lớp bắt đầu ngay cạnh ở f31: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 196,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track #189 dừng ở f30, track #196 cùng lớp bắt đầu ngay cạnh ở f31: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 197,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track #189 dừng ở f30, track #197 cùng lớp bắt đầu ngay cạnh ở f31: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 198,
+    "label": "drivable",
+    "frame": 32,
+    "detail": "track #182 dừng ở f30, track #198 cùng lớp bắt đầu ngay cạnh ở f32: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 199,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track #198 dừng ở f32, track #199 cùng lớp bắt đầu ngay cạnh ở f33: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 217,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track #113 dừng ở f46, track #217 cùng lớp bắt đầu ngay cạnh ở f47: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-21",
+    "track": 224,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track #213 dừng ở f47, track #224 cùng lớp bắt đầu ngay cạnh ở f48: cùng vật thể bị đổi ID? (nếu chắc chắn là cùng vật thể thì nối lại một ID)",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 1,
+    "detail": "polygon nhảy 21.2 px từ f0 sang f1 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 2,
+    "detail": "polygon nhảy 98.2 px từ f1 sang f2 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 3,
+    "detail": "polygon nhảy 55.0 px từ f2 sang f3 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 4,
+    "detail": "polygon nhảy 64.2 px từ f3 sang f4 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 5,
+    "detail": "polygon nhảy 28.2 px từ f4 sang f5 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 6,
+    "detail": "polygon nhảy 52.9 px từ f5 sang f6 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 8,
+    "detail": "polygon nhảy 38.8 px từ f7 sang f8 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 9,
+    "detail": "polygon nhảy 131.5 px từ f8 sang f9 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 10,
+    "detail": "polygon nhảy 61.0 px từ f9 sang f10 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 11,
+    "detail": "polygon nhảy 62.9 px từ f10 sang f11 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 13,
+    "detail": "polygon nhảy 55.5 px từ f12 sang f13 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 14,
+    "detail": "polygon nhảy 86.9 px từ f13 sang f14 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 15,
+    "detail": "polygon nhảy 10.6 px từ f14 sang f15 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 16,
+    "detail": "polygon nhảy 43.8 px từ f15 sang f16 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 17,
+    "detail": "polygon nhảy 47.4 px từ f16 sang f17 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 18,
+    "detail": "polygon nhảy 99.0 px từ f17 sang f18 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 19,
+    "detail": "polygon nhảy 77.8 px từ f18 sang f19 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 20,
+    "detail": "polygon nhảy 99.8 px từ f19 sang f20 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 21,
+    "detail": "polygon nhảy 121.3 px từ f20 sang f21 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 22,
+    "detail": "polygon nhảy 55.6 px từ f21 sang f22 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 23,
+    "detail": "polygon nhảy 72.7 px từ f22 sang f23 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 24,
+    "detail": "polygon nhảy 57.3 px từ f23 sang f24 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 25,
+    "detail": "polygon nhảy 42.6 px từ f24 sang f25 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 26,
+    "detail": "polygon nhảy 59.5 px từ f25 sang f26 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 27,
+    "detail": "polygon nhảy 109.4 px từ f26 sang f27 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 28,
+    "detail": "polygon nhảy 65.0 px từ f27 sang f28 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 29,
+    "detail": "polygon nhảy 43.5 px từ f28 sang f29 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 30,
+    "detail": "polygon nhảy 32.1 px từ f29 sang f30 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 31,
+    "detail": "polygon nhảy 32.1 px từ f30 sang f31 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 32,
+    "detail": "polygon nhảy 195.9 px từ f31 sang f32 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 33,
+    "detail": "polygon nhảy 72.5 px từ f32 sang f33 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 34,
+    "detail": "polygon nhảy 101.1 px từ f33 sang f34 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 35,
+    "detail": "polygon nhảy 12.5 px từ f34 sang f35 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 36,
+    "detail": "polygon nhảy 84.5 px từ f35 sang f36 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 37,
+    "detail": "polygon nhảy 70.1 px từ f36 sang f37 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 38,
+    "detail": "polygon nhảy 61.9 px từ f37 sang f38 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 39,
+    "detail": "polygon nhảy 53.0 px từ f38 sang f39 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 40,
+    "detail": "polygon nhảy 14.7 px từ f39 sang f40 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 41,
+    "detail": "polygon nhảy 21.8 px từ f40 sang f41 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 42,
+    "detail": "polygon nhảy 69.9 px từ f41 sang f42 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 43,
+    "detail": "polygon nhảy 37.7 px từ f42 sang f43 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 44,
+    "detail": "polygon nhảy 22.7 px từ f43 sang f44 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 45,
+    "detail": "polygon nhảy 80.0 px từ f44 sang f45 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 46,
+    "detail": "polygon nhảy 89.1 px từ f45 sang f46 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 48,
+    "detail": "polygon nhảy 11.8 px từ f47 sang f48 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 0,
+    "label": "crosswalk",
+    "frame": 49,
+    "detail": "polygon nhảy 222.6 px từ f48 sang f49 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 87,
+    "label": "road_curb",
+    "frame": 39,
+    "detail": "polyline nhảy 10.1 px từ f38 sang f39 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 1,
+    "detail": "polygon nhảy 33.9 px từ f0 sang f1 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 2,
+    "detail": "polygon nhảy 53.4 px từ f1 sang f2 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 4,
+    "detail": "polygon nhảy 33.6 px từ f3 sang f4 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 5,
+    "detail": "polygon nhảy 41.6 px từ f4 sang f5 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 6,
+    "detail": "polygon nhảy 287.3 px từ f5 sang f6 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 7,
+    "detail": "polygon nhảy 357.8 px từ f6 sang f7 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 8,
+    "detail": "polygon nhảy 291.6 px từ f7 sang f8 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 9,
+    "detail": "polygon nhảy 207.8 px từ f8 sang f9 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 10,
+    "detail": "polygon nhảy 25.1 px từ f9 sang f10 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 11,
+    "detail": "polygon nhảy 47.7 px từ f10 sang f11 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 12,
+    "detail": "polygon nhảy 15.3 px từ f11 sang f12 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "polygon nhảy 180.0 px từ f13 sang f14 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 15,
+    "detail": "polygon nhảy 234.8 px từ f14 sang f15 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 16,
+    "detail": "polygon nhảy 19.3 px từ f15 sang f16 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 17,
+    "detail": "polygon nhảy 19.5 px từ f16 sang f17 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 18,
+    "detail": "polygon nhảy 68.0 px từ f17 sang f18 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 19,
+    "detail": "polygon nhảy 261.0 px từ f18 sang f19 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "polygon nhảy 57.8 px từ f19 sang f20 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 21,
+    "detail": "polygon nhảy 183.5 px từ f20 sang f21 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 22,
+    "detail": "polygon nhảy 22.9 px từ f21 sang f22 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 23,
+    "detail": "polygon nhảy 62.4 px từ f22 sang f23 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 24,
+    "detail": "polygon nhảy 116.4 px từ f23 sang f24 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 25,
+    "detail": "polygon nhảy 110.9 px từ f24 sang f25 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 26,
+    "detail": "polygon nhảy 36.3 px từ f25 sang f26 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "polygon nhảy 203.3 px từ f26 sang f27 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 28,
+    "detail": "polygon nhảy 129.6 px từ f27 sang f28 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 29,
+    "detail": "polygon nhảy 24.6 px từ f28 sang f29 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "polygon nhảy 161.7 px từ f29 sang f30 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 32,
+    "detail": "polygon nhảy 319.6 px từ f31 sang f32 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "polygon nhảy 254.9 px từ f32 sang f33 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 34,
+    "detail": "polygon nhảy 120.5 px từ f33 sang f34 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 35,
+    "detail": "polygon nhảy 48.7 px từ f34 sang f35 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 36,
+    "detail": "polygon nhảy 35.9 px từ f35 sang f36 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 37,
+    "detail": "polygon nhảy 15.4 px từ f36 sang f37 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 38,
+    "detail": "polygon nhảy 61.0 px từ f37 sang f38 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 39,
+    "detail": "polygon nhảy 66.1 px từ f38 sang f39 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 41,
+    "detail": "polygon nhảy 50.4 px từ f40 sang f41 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 42,
+    "detail": "polygon nhảy 23.2 px từ f41 sang f42 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 43,
+    "detail": "polygon nhảy 47.8 px từ f42 sang f43 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 44,
+    "detail": "polygon nhảy 39.9 px từ f43 sang f44 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 113,
+    "label": "drivable",
+    "frame": 45,
+    "detail": "polygon nhảy 11.9 px từ f44 sang f45 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 186,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "polygon nhảy 59.1 px từ f30 sang f31 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 188,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "polygon nhảy 39.3 px từ f30 sang f31 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 217,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "polygon nhảy 293.6 px từ f47 sang f48 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-23",
+    "track": 217,
+    "label": "drivable",
+    "frame": 49,
+    "detail": "polygon nhảy 53.9 px từ f48 sang f49 (ngưỡng 10 px)",
+    "severity": "nhẹ"
+  },
+  {
+    "code": "QCV-24",
+    "track": 1,
+    "label": "crosswalk",
+    "frame": 0,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 6,
+    "label": "traffic_light",
+    "frame": 0,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 8,
+    "label": "traffic_sign",
+    "frame": 0,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 9,
+    "label": "traffic_light",
+    "frame": 1,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 13,
+    "label": "crosswalk",
+    "frame": 4,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 14,
+    "label": "crosswalk",
+    "frame": 4,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 15,
+    "label": "crosswalk",
+    "frame": 4,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 16,
+    "label": "traffic_light",
+    "frame": 4,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 17,
+    "label": "road_curb",
+    "frame": 5,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 20,
+    "label": "crosswalk",
+    "frame": 6,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 21,
+    "label": "crosswalk",
+    "frame": 6,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 22,
+    "label": "crosswalk",
+    "frame": 7,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 23,
+    "label": "crosswalk",
+    "frame": 7,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 25,
+    "label": "traffic_light",
+    "frame": 7,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 28,
+    "label": "crosswalk",
+    "frame": 9,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 29,
+    "label": "road_curb",
+    "frame": 9,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 30,
+    "label": "traffic_sign",
+    "frame": 9,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 32,
+    "label": "crosswalk",
+    "frame": 10,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 33,
+    "label": "road_curb",
+    "frame": 10,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 34,
+    "label": "road_curb",
+    "frame": 10,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 35,
+    "label": "crosswalk",
+    "frame": 11,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 36,
+    "label": "road_curb",
+    "frame": 11,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 38,
+    "label": "traffic_light",
+    "frame": 11,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 39,
+    "label": "traffic_light",
+    "frame": 12,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 41,
+    "label": "traffic_sign",
+    "frame": 13,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 44,
+    "label": "crosswalk",
+    "frame": 16,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 45,
+    "label": "crosswalk",
+    "frame": 17,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 46,
+    "label": "crosswalk",
+    "frame": 17,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 47,
+    "label": "road_curb",
+    "frame": 17,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 48,
+    "label": "traffic_light",
+    "frame": 17,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 49,
+    "label": "traffic_sign",
+    "frame": 17,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 50,
+    "label": "traffic_sign",
+    "frame": 17,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 51,
+    "label": "traffic_sign",
+    "frame": 17,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 52,
+    "label": "traffic_sign",
+    "frame": 18,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 54,
+    "label": "traffic_sign",
+    "frame": 19,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 55,
+    "label": "crosswalk",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 56,
+    "label": "road_curb",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 58,
+    "label": "traffic_sign",
+    "frame": 21,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 59,
+    "label": "crosswalk",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 61,
+    "label": "road_curb",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 62,
+    "label": "road_curb",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 63,
+    "label": "road_curb",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 65,
+    "label": "traffic_sign",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 67,
+    "label": "traffic_light",
+    "frame": 25,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 68,
+    "label": "road_curb",
+    "frame": 26,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 69,
+    "label": "traffic_light",
+    "frame": 26,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 71,
+    "label": "traffic_light",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 72,
+    "label": "traffic_light",
+    "frame": 29,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 73,
+    "label": "road_curb",
+    "frame": 30,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 74,
+    "label": "traffic_light",
+    "frame": 30,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 75,
+    "label": "traffic_light",
+    "frame": 30,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 77,
+    "label": "crosswalk",
+    "frame": 32,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 78,
+    "label": "road_curb",
+    "frame": 32,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 81,
+    "label": "traffic_sign",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 82,
+    "label": "crosswalk",
+    "frame": 34,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 83,
+    "label": "crosswalk",
+    "frame": 34,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 84,
+    "label": "crosswalk",
+    "frame": 34,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 85,
+    "label": "crosswalk",
+    "frame": 35,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 86,
+    "label": "crosswalk",
+    "frame": 36,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 88,
+    "label": "traffic_sign",
+    "frame": 36,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 89,
+    "label": "crosswalk",
+    "frame": 37,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 90,
+    "label": "crosswalk",
+    "frame": 37,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 91,
+    "label": "traffic_light",
+    "frame": 37,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 92,
+    "label": "traffic_sign",
+    "frame": 37,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 94,
+    "label": "crosswalk",
+    "frame": 39,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 96,
+    "label": "traffic_sign",
+    "frame": 39,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 97,
+    "label": "traffic_sign",
+    "frame": 39,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 98,
+    "label": "crosswalk",
+    "frame": 41,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 101,
+    "label": "traffic_sign",
+    "frame": 43,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 103,
+    "label": "road_curb",
+    "frame": 44,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 104,
+    "label": "crosswalk",
+    "frame": 45,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 105,
+    "label": "traffic_light",
+    "frame": 45,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 106,
+    "label": "road_curb",
+    "frame": 46,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 108,
+    "label": "crosswalk",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 109,
+    "label": "road_curb",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 110,
+    "label": "road_curb",
+    "frame": 48,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 111,
+    "label": "crosswalk",
+    "frame": 49,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 112,
+    "label": "traffic_light",
+    "frame": 49,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 114,
+    "label": "drivable",
+    "frame": 6,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 115,
+    "label": "drivable",
+    "frame": 6,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 116,
+    "label": "drivable",
+    "frame": 6,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 117,
+    "label": "drivable",
+    "frame": 6,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 118,
+    "label": "drivable",
+    "frame": 6,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 119,
+    "label": "drivable",
+    "frame": 8,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 120,
+    "label": "drivable",
+    "frame": 8,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 121,
+    "label": "drivable",
+    "frame": 8,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 122,
+    "label": "drivable",
+    "frame": 8,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 123,
+    "label": "drivable",
+    "frame": 8,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 124,
+    "label": "drivable",
+    "frame": 9,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 125,
+    "label": "drivable",
+    "frame": 12,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 126,
+    "label": "drivable",
+    "frame": 13,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 127,
+    "label": "drivable",
+    "frame": 13,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 128,
+    "label": "drivable",
+    "frame": 13,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 129,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 130,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 131,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 132,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 133,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 134,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 135,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 136,
+    "label": "drivable",
+    "frame": 14,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 137,
+    "label": "drivable",
+    "frame": 19,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 138,
+    "label": "drivable",
+    "frame": 19,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 139,
+    "label": "drivable",
+    "frame": 19,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 140,
+    "label": "drivable",
+    "frame": 19,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 141,
+    "label": "drivable",
+    "frame": 19,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 142,
+    "label": "drivable",
+    "frame": 19,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 143,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 144,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 145,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 146,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 147,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 148,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 149,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 150,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 151,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 152,
+    "label": "drivable",
+    "frame": 20,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 153,
+    "label": "drivable",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 154,
+    "label": "drivable",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 155,
+    "label": "drivable",
+    "frame": 23,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 156,
+    "label": "drivable",
+    "frame": 25,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 157,
+    "label": "drivable",
+    "frame": 25,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 158,
+    "label": "drivable",
+    "frame": 25,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 159,
+    "label": "drivable",
+    "frame": 25,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 160,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 161,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 162,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 163,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 164,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 165,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 166,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 167,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 168,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 169,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 170,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 171,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 172,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 173,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 174,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 175,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 176,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 177,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 178,
+    "label": "drivable",
+    "frame": 27,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 179,
+    "label": "drivable",
+    "frame": 28,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 180,
+    "label": "drivable",
+    "frame": 28,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 181,
+    "label": "drivable",
+    "frame": 28,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 182,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 183,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 184,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 185,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 186,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 187,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 188,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 189,
+    "label": "drivable",
+    "frame": 30,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 190,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 191,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 192,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 193,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 194,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 195,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 196,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 197,
+    "label": "drivable",
+    "frame": 31,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 198,
+    "label": "drivable",
+    "frame": 32,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 199,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 200,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 201,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 202,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 203,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 204,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 205,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 206,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 207,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 208,
+    "label": "drivable",
+    "frame": 33,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 209,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 210,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 211,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 212,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 213,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 214,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 215,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 216,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 218,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 219,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 220,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 221,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 222,
+    "label": "drivable",
+    "frame": 47,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 223,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 224,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 225,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 226,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 227,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 228,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 229,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 230,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 231,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 232,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  },
+  {
+    "code": "QCV-24",
+    "track": 233,
+    "label": "drivable",
+    "frame": 48,
+    "detail": "track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?",
+    "severity": "chính"
+  }
+]
