@@ -8,7 +8,7 @@
 |---|---|---|
 | `lane` | Polyline; `position`: L1/R1/L2/R2/other; `style`: solid/dashed; `color`: white/yellow/other; `kind`: single/double | Theo tâm vạch sơn nhìn thấy; L1/R1 gần làn xe đang chạy, L2/R2 xa hơn. Không dùng biên vùng đường để suy ra vạch. |
 | `road_curb` | Polyline; không có thuộc tính | Theo ranh giới bó vỉa và mặt đường nhìn thấy; không gán mép xe hoặc bóng đổ. |
-| `drivable` | Mask tô bằng brush trên CVAT; `area_type`: direct/alternative | Tô kín phần mặt đường nhìn thấy có thể chạy, chỉnh biên bằng brush/eraser; giữ các lỗ và phần bị vật che không được tô. direct là vùng đang đi, alternative là vùng có thể chuyển sang. Kiểm từng frame, không suy rộng xuyên vật che. |
+| `drivable` | Polygon **Track** có tô màu trên CVAT; `area_type`: direct/alternative | Tạo Track cho vùng mặt đường nhìn thấy có thể chạy; chỉnh biên bằng các đỉnh polygon. Giữ ID khi cùng vùng còn liên tục qua các frame, đặt outside khi vùng biến mất. Giữ phần người gán đã sửa; chia thành nhiều polygon nếu cần để không tô kín lỗ hoặc vật che. direct là vùng đang đi, alternative là vùng có thể chuyển sang. Kiểm từng frame, không suy rộng xuyên vật che. |
 | `traffic_light` | Rectangle; `color`: red/yellow/green/off/unknown; `type`: vehicle/pedestrian/beacon | Ôm cụm đèn tín hiệu, không gồm cột. Đọc màu đang sáng; không rõ dùng unknown, không mặc định red hoặc off. |
 | `traffic_sign` | Rectangle; `group`: prohibitory/mandatory/warning/information/supplementary/other | Chỉ gán biển có mặt chứa nội dung hướng về phía xe quay video, phục vụ hướng lưu thông của xe (R-LBX-6). Rectangle ôm mặt biển, không gồm cột; không gán mặt lưng biển hoặc bảng quảng cáo. Chọn nhóm theo nội dung quan sát được. |
 
@@ -25,7 +25,7 @@ Lý do đề xuất: cả 5 lớp có đầu ra từ bộ pre-label chuyên bi�
 
 ## 3. Kiểm thử và ca chưa rõ
 
-**Cập nhật bản nháp theo CR-LBX-01, liên quan R-LBX-4:** Người dùng yêu cầu dùng mask tô bằng brush cho `drivable` trên cả 9 clip. Mask lưu vùng pixel, không chỉ đường viền; màu hiển thị và độ trong suốt không phải thuộc tính nhãn. Model chỉ pre-label vùng đường, annotator phải kiểm tra hình học và `area_type`. Schema Road v2.0 của bài vẫn yêu cầu polygon: bản mask phục vụ thao tác trên CVAT, chưa được xác nhận tương thích bộ chấm hoặc định dạng nộp. Trước khi nộp, nhóm cần Coach duyệt ngoại lệ hoặc chuyển mask thành polygon và kiểm lại. 4 lớp còn lại giữ kiểu hình học trong bảng.
+**Cập nhật bản nháp theo CR-LBX-03, thay thế CR-LBX-01, liên quan R-LBX-4:** `drivable` dùng polygon Track trên cả 9 clip, phù hợp kiểu polygon của Road v2.0. CVAT local không hỗ trợ mask brush dạng Track. Khi chuyển đổi, lấy mask đã lưu trên CVAT gồm các chỉnh sửa thủ công; không dùng lại pre-label cũ. Giữ vùng được tô và các lỗ bằng nhiều polygon khi cần; kiểm hình học từng frame sau chuyển đổi. Mỗi frame quan sát có keyframe để tránh nội suy làm thay đổi phần đã sửa. Màu phủ và độ trong suốt chỉ là hiển thị; tăng Shape opacity trong Appearance nếu vùng tô quá nhạt. Model không xác nhận `area_type`; annotator vẫn phải kiểm tra thuộc tính và ID. 4 lớp còn lại giữ kiểu hình học trong bảng.
 
 Trước khi chốt, nhóm gán thử 3 frame và ghi ít nhất 3 ca thật vào `edge_cases.csv`, kèm clip/frame, Rule ID và lý do. Chưa điền ví dụ dương/âm vì chưa có ví dụ được nhóm xác nhận. Các vấn đề cần thử: vạch mờ, che khuất toàn phần, đèn không rõ màu và ranh giới direct/alternative.
 
