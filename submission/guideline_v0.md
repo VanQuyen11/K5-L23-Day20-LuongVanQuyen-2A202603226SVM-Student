@@ -10,17 +10,18 @@
 | `road_curb` | Polyline; không có thuộc tính | Theo ranh giới bó vỉa và mặt đường nhìn thấy; không gán mép xe hoặc bóng đổ. |
 | `drivable` | Mask tô bằng brush trên CVAT; `area_type`: direct/alternative | Tô kín phần mặt đường nhìn thấy có thể chạy, chỉnh biên bằng brush/eraser; giữ các lỗ và phần bị vật che không được tô. direct là vùng đang đi, alternative là vùng có thể chuyển sang. Kiểm từng frame, không suy rộng xuyên vật che. |
 | `traffic_light` | Rectangle; `color`: red/yellow/green/off/unknown; `type`: vehicle/pedestrian/beacon | Ôm cụm đèn tín hiệu, không gồm cột. Đọc màu đang sáng; không rõ dùng unknown, không mặc định red hoặc off. |
-| `traffic_sign` | Rectangle; `group`: prohibitory/mandatory/warning/information/supplementary/other | Ôm mặt biển, không gồm cột; không gán bảng quảng cáo. Chọn nhóm theo nội dung đọc được. |
+| `traffic_sign` | Rectangle; `group`: prohibitory/mandatory/warning/information/supplementary/other | Chỉ gán biển có mặt chứa nội dung hướng về phía xe quay video, phục vụ hướng lưu thông của xe (R-LBX-6). Rectangle ôm mặt biển, không gồm cột; không gán mặt lưng biển hoặc bảng quảng cáo. Chọn nhóm theo nội dung quan sát được. |
 
 Lý do đề xuất: cả 5 lớp có đầu ra từ bộ pre-label chuyên biệt hiện tại; đây chỉ là bằng chứng model có dự đoán, không xác nhận nhãn đúng. Nhóm phải kiểm tra sự hiện diện trong clip rồi chốt cùng phạm vi cho cả 2 vòng. `crosswalk`, `stop_line`, `road_arrow`, `road_text` nằm ngoài phạm vi bản nháp này; chưa yêu cầu xóa nhãn hiện có. Không gán xe hoặc người.
 
-## 2. Năm quy tắc video — phiên bản v0
+## 2. Sáu quy tắc video — bản nháp v0 cập nhật
 
 1. **[R-LBX-1] ID ổn định:** Khi cùng một đối tượng còn được nhận diện qua các frame, giữ 1 track ID; không tạo track mới chỉ vì model ngắt đoạn. Kiểm tất cả 50 frame, không đổi ID giữa 2 đối tượng.
 2. **[R-LBX-2] Bị che:** Khi còn thấy một phần đối tượng, chỉnh hình học theo phần nhìn thấy và bật occluded; khi không thấy hoàn toàn, đặt outside tại frame đầu tiên không thấy. Không để hình nội suy chạy xuyên khoảng vắng; chỉ nối lại ID nếu xác nhận cùng đối tượng.
 3. **[R-LBX-3] Kết thúc track:** Khi đối tượng rời hình hoặc không còn hiện diện, đặt outside ở frame đầu tiên vắng mặt; không kéo nhãn đến frame 49 theo mặc định. Track còn nhìn thấy ở frame 49 được kết thúc ở frame đó.
 4. **[R-LBX-4] Bắt đầu track:** Khi xuất hiện đối tượng mới, bắt đầu tại frame đầu tiên nhìn thấy và tạo ID riêng. Kiểm đủ lớp, kiểu hình học và thuộc tính trong bảng; chỉnh keyframe khi nội suy lệch. Mục tiêu kiểm chéo polyline là độ lệch trung bình ≤5 px; ngưỡng ghép của script ≤20 px không đồng nghĩa chất lượng đạt.
 5. **[R-LBX-5] Màu đèn:** Khi trạng thái đèn thay đổi, đặt keyframe và cập nhật color tại đúng frame đầu tiên thấy trạng thái mới. Kiểm từng frame quanh chuyển màu; không tự sửa một trạng thái ngắn chỉ vì script báo flicker. Giá trị mặc định và confidence của model không thay thế quan sát.
+6. **[R-LBX-6] Hướng mặt biển:** Chỉ gán `traffic_sign` khi mặt có ký hiệu/chữ quay về phía xe đang tiến tới, tức mặt biển đối diện hướng chuyển động của xe quay video và hướng dẫn cho chiều xe đang đi. Không gán mặt lưng biển, biển quay sang hướng đường khác hoặc biển phục vụ chiều xe đối diện. Biển nhìn xiên vẫn được gán nếu xác định được mặt trước và hướng áp dụng; không yêu cầu mặt biển vuông góc tuyệt đối với camera. Nếu chỉ thấy cạnh biển hoặc chưa xác định được hướng áp dụng, ghi ca cần review và không tự suy đoán. Quy tắc được thêm theo CR-LBX-02.
 
 ## 3. Kiểm thử và ca chưa rõ
 
