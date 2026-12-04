@@ -8,7 +8,7 @@
 |---|---|---|
 | `lane` | Polyline; `position`: L1/R1/L2/R2/other; `style`: solid/dashed; `color`: white/yellow/other; `kind`: single/double | Theo tâm vạch sơn nhìn thấy; L1/R1 gần làn xe đang chạy, L2/R2 xa hơn. Không dùng biên vùng đường để suy ra vạch. |
 | `road_curb` | Polyline; không có thuộc tính | Theo ranh giới bó vỉa và mặt đường nhìn thấy; không gán mép xe hoặc bóng đổ. |
-| `drivable` | Polygon; `area_type`: direct/alternative | Khoanh vùng đường nhìn thấy có thể chạy; direct là vùng đang đi, alternative là vùng có thể chuyển sang. Không suy rộng xuyên vật che. |
+| `drivable` | Mask tô bằng brush trên CVAT; `area_type`: direct/alternative | Tô kín phần mặt đường nhìn thấy có thể chạy, chỉnh biên bằng brush/eraser; giữ các lỗ và phần bị vật che không được tô. direct là vùng đang đi, alternative là vùng có thể chuyển sang. Kiểm từng frame, không suy rộng xuyên vật che. |
 | `traffic_light` | Rectangle; `color`: red/yellow/green/off/unknown; `type`: vehicle/pedestrian/beacon | Ôm cụm đèn tín hiệu, không gồm cột. Đọc màu đang sáng; không rõ dùng unknown, không mặc định red hoặc off. |
 | `traffic_sign` | Rectangle; `group`: prohibitory/mandatory/warning/information/supplementary/other | Ôm mặt biển, không gồm cột; không gán bảng quảng cáo. Chọn nhóm theo nội dung đọc được. |
 
@@ -23,6 +23,8 @@ Lý do đề xuất: cả 5 lớp có đầu ra từ bộ pre-label chuyên bi�
 5. **[R-LBX-5] Màu đèn:** Khi trạng thái đèn thay đổi, đặt keyframe và cập nhật color tại đúng frame đầu tiên thấy trạng thái mới. Kiểm từng frame quanh chuyển màu; không tự sửa một trạng thái ngắn chỉ vì script báo flicker. Giá trị mặc định và confidence của model không thay thế quan sát.
 
 ## 3. Kiểm thử và ca chưa rõ
+
+**Cập nhật bản nháp theo CR-LBX-01, liên quan R-LBX-4:** Người dùng yêu cầu dùng mask tô bằng brush cho `drivable` trên cả 9 clip. Mask lưu vùng pixel, không chỉ đường viền; màu hiển thị và độ trong suốt không phải thuộc tính nhãn. Model chỉ pre-label vùng đường, annotator phải kiểm tra hình học và `area_type`. Schema Road v2.0 của bài vẫn yêu cầu polygon: bản mask phục vụ thao tác trên CVAT, chưa được xác nhận tương thích bộ chấm hoặc định dạng nộp. Trước khi nộp, nhóm cần Coach duyệt ngoại lệ hoặc chuyển mask thành polygon và kiểm lại. 4 lớp còn lại giữ kiểu hình học trong bảng.
 
 Trước khi chốt, nhóm gán thử 3 frame và ghi ít nhất 3 ca thật vào `edge_cases.csv`, kèm clip/frame, Rule ID và lý do. Chưa điền ví dụ dương/âm vì chưa có ví dụ được nhóm xác nhận. Các vấn đề cần thử: vạch mờ, che khuất toàn phần, đèn không rõ màu và ranh giới direct/alternative.
 

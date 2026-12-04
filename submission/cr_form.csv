@@ -1,0 +1,2 @@
+cr_id,team,proposer,evidence,rule_id,current_rule,problem,proposed_rule,impact,status,coach_note
+CR-LBX-01,LBX,user,Yêu cầu trực tiếp dùng Mask tô bằng brush cho 9 clip,R-LBX-4,drivable dạng polygon,Người dùng muốn chỉnh vùng pixel bằng brush,drivable dùng mask và kiểm từng frame,Đổi 1 lớp trên 9 clip; 4 lớp trong guideline giữ nguyên; cần kiểm tương thích bộ chấm,Áp dụng bản nháp theo yêu cầu người dùng; chờ Coach xác nhận cho bài nộp,Chưa có xác nhận của Coach
