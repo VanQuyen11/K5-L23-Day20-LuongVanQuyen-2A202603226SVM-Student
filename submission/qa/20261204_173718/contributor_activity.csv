@@ -1,0 +1,6 @@
+﻿account_alias,save_job_events,job_ids,clips,evidence,interpretation
+group_lead,10,57;59,clip_174;clip_354,CVAT event log: save:job,Evidence of saved work; event counts are not counts of reviewed labels
+lbx_annotator1,18,55;56;58;60,clip_089;clip_152;clip_226;clip_406,CVAT event log: save:job,Evidence of saved work; event counts are not counts of reviewed labels
+lbx_annotator2,2,54,clip_086,CVAT event log: save:job,Evidence of saved work; event counts are not counts of reviewed labels
+lbx_annotator3,3,52;53,clip_023;clip_083,CVAT event log: save:job,Evidence of saved work; event counts are not counts of reviewed labels
+lbx_annotator4,3,54,clip_086,CVAT event log: save:job,Evidence of saved work; event counts are not counts of reviewed labels
