@@ -1,0 +1,11 @@
+{
+  "clip": "clip_023",
+  "tracks": 51,
+  "observations": 160,
+  "source_artifact": "day20_LBX_specialists_v2/clip_023/tracks.json",
+  "source_sha256": "db2b06a0d754bb050b45dabfe9a526d8aea78fec0df043853595c4d3bf6a0bdd",
+  "xml_origin": "Reconstructed from saved model observations; not an original CVAT export",
+  "attributes": "Model artifact does not contain attribute values; none invented",
+  "human_reviewed_ids": "Not established; do not calculate human acceptance rate from this pair",
+  "comparison_limit": "Corrected snapshot includes model reruns and polygon conversions as well as human edits"
+}

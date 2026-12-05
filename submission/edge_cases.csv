@@ -1,0 +1,8 @@
+﻿ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-LBX-01,clip_023,25,Polyline lane kéo tới thân xe phía trước; XML track 12; Codex quan sát ảnh và overlay,Kiểm frame lân cận; kết thúc phần nhìn thấy trước vật che,A,R-LBX-2,,Đã sàng lọc ảnh; chờ đối chiếu kết quả nhóm sửa
+EC-LBX-02,clip_086,25,Polyline lane chéo tới xe phía trước trong cảnh đêm; XML track 19,Đối chiếu vạch sơn nhìn thấy trước khi giữ đoạn gán,A,R-LBX-4,,Đã sàng lọc ảnh; chờ đối chiếu kết quả nhóm sửa
+EC-LBX-03,clip_086,41,Polyline lane đi qua vị trí xe máy; XML track 45,Kiểm phần bị che; không kéo nhãn lên xe,A,R-LBX-2,,Đã sàng lọc ảnh; chờ đối chiếu kết quả nhóm sửa
+EC-LBX-04,clip_406,32,Polyline lane theo mép đường phải chưa thấy vạch sơn tương ứng; XML track 30,Phân biệt vạch sơn và mép đường,A,R-LBX-4,,Đã sàng lọc ảnh; chờ đối chiếu kết quả nhóm sửa
+EC-LBX-05,clip_406,42,Polyline lane kéo tới đuôi xe tải; XML track 42,Đối chiếu vạch nhìn thấy; kiểm phần bị che,A,R-LBX-2,,Đã sàng lọc ảnh; chờ đối chiếu kết quả nhóm sửa
+EC-LBX-06,clip_174,6,Box traffic_sign bao bảng chữ đỏ vàng; XML track 7,Phóng to đọc nội dung; phân biệt biển giao thông và bảng khác,C,R-LBX-6,CR-LBX-02,Chưa xác nhận nhầm lớp tại vị trí này
+EC-LBX-07,clip_406,7,Box traffic_sign nhỏ gần cờ và cây; XML track 10,Phóng to kiểm đối tượng thực; không suy đoán từ box,C,R-LBX-6,CR-LBX-02,Chưa xác nhận nhầm lớp tại vị trí này
